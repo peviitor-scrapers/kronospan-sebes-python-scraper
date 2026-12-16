@@ -14,7 +14,7 @@
 
 ## Current Job Listings (1)
 
-_Generated: 2026-12-16T02:11:09.173920+00:00_
+_Generated: 2026-12-16T17:00:31.495599+00:00_
 
 ### Inginer chimist – instalația de formaldehidă / Formalin Production
 
