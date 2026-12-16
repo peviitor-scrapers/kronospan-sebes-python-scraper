@@ -10,11 +10,11 @@
 | Location | JUD. ALBA, MUN. SEBEŞ, STR. MIHAIL KOGALNICEANU, NR.59 |
 | Website | [https://kronospan.com](https://kronospan.com) |
 | Careers | [https://kronospan-candidate.talent-soft.com/pages/offre/listeoffre.aspx?lcid=1048&facet_Entity=473](https://kronospan-candidate.talent-soft.com/pages/offre/listeoffre.aspx?lcid=1048&facet_Entity=473) |
-| Last Scraped | 2026-12-15 |
+| Last Scraped | 2026-12-16 |
 
 ## Current Job Listings (1)
 
-_Generated: 2026-12-15T01:21:06.719474+00:00_
+_Generated: 2026-12-16T02:11:09.173920+00:00_
 
 ### Inginer chimist – instalația de formaldehidă / Formalin Production
 
