@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-16T17:00:28.372611+00:00",
+  "validatedAt": "2026-12-17T12:49:17.435006+00:00",
   "source": "ANAF",
   "brand": "Kronospan",
   "anaf": {
@@ -74,7 +74,7 @@
     "scraperFile": "https://github.com/peviitor-scrapers/kronospan-sebes-python-scraper/actions/workflows/scrape.yml",
     "blocked": "no",
     "noscraper": "no",
-    "_version_": 1884696940198756352,
+    "_version_": 1884752894878547968,
     "_root_": "11358544"
   },
   "summary": {
