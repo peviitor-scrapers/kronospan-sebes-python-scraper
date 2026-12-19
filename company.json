@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-18T12:27:56.547492+00:00",
+  "validatedAt": "2026-12-19T11:50:15.294383+00:00",
   "source": "ANAF",
   "brand": "Kronospan",
   "anaf": {
@@ -60,9 +60,11 @@
     "id": "11358544",
     "company": "KRONOSPAN SEBES SA",
     "brand": "Kronospan",
-    "status": "activ",
+    "status": "radiat",
     "location": [
-      "JUD. ALBA, MUN. SEBEŞ, STR. MIHAIL KOGALNICEANU, NR.59"
+      "judet: Alba",
+      "localitate: Municipiul Sebeş",
+      "adresa: România, Alba, Municipiul Sebeş, Str. MIHAIL KOGĂLNICEANU, 59, 0, 2575"
     ],
     "website": [
       "https://kronospan.com"
@@ -70,11 +72,11 @@
     "career": [
       "https://kronospan-candidate.talent-soft.com/pages/offre/listeoffre.aspx?lcid=1048&facet_Entity=473"
     ],
-    "lastScraped": "2026-12-17",
+    "lastScraped": "2026-12-18",
     "scraperFile": "https://github.com/peviitor-scrapers/kronospan-sebes-python-scraper/actions/workflows/scrape.yml",
     "blocked": "no",
     "noscraper": "no",
-    "_version_": 1884827689407217664,
+    "_version_": 1884986995163267072,
     "_root_": "11358544"
   },
   "summary": {
