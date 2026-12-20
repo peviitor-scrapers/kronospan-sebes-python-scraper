@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-19T11:50:15.294383+00:00",
+  "validatedAt": "2026-12-20T11:56:34.337338+00:00",
   "source": "ANAF",
   "brand": "Kronospan",
   "anaf": {
@@ -60,7 +60,7 @@
     "id": "11358544",
     "company": "KRONOSPAN SEBES SA",
     "brand": "Kronospan",
-    "status": "radiat",
+    "status": "activ",
     "location": [
       "judet: Alba",
       "localitate: Municipiul Sebeş",
@@ -72,11 +72,11 @@
     "career": [
       "https://kronospan-candidate.talent-soft.com/pages/offre/listeoffre.aspx?lcid=1048&facet_Entity=473"
     ],
-    "lastScraped": "2026-12-18",
+    "lastScraped": "2026-12-19",
     "scraperFile": "https://github.com/peviitor-scrapers/kronospan-sebes-python-scraper/actions/workflows/scrape.yml",
     "blocked": "no",
     "noscraper": "no",
-    "_version_": 1884986995163267072,
+    "_version_": 1885085398316613641,
     "_root_": "11358544"
   },
   "summary": {
