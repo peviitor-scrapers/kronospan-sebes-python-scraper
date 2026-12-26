@@ -1,5 +1,5 @@
 {
-  "validatedAt": "2026-12-25T13:30:53.160669+00:00",
+  "validatedAt": "2026-12-26T12:49:06.048409+00:00",
   "source": "ANAF",
   "brand": "Kronospan",
   "anaf": {
@@ -70,11 +70,11 @@
     "career": [
       "https://kronospan-candidate.talent-soft.com/pages/offre/listeoffre.aspx?lcid=1048&facet_Entity=473"
     ],
-    "lastScraped": "2026-12-24",
+    "lastScraped": "2026-12-25",
     "scraperFile": "https://github.com/peviitor-scrapers/kronospan-sebes-python-scraper/actions/workflows/scrape.yml",
     "blocked": "no",
     "noscraper": "no",
-    "_version_": 1885465041288822784,
+    "_version_": 1885555081485484032,
     "_root_": "11358544"
   },
   "summary": {
